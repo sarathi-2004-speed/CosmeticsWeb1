@@ -1,0 +1,22 @@
+main {
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
+
+.letter-spacing-2 {
+  letter-spacing: 0.2em;
+}
+
+.ratio-21x9 {
+  position: relative;
+  width: 100%;
+  padding-top: calc(100% / 21 * 9);
+}
+
+.ratio-21x9 > * {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+}
